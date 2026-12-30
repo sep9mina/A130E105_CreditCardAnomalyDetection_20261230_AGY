@@ -1,0 +1,30 @@
+# 原始大型資料集（143.8 MB，超過 GitHub 單檔 100 MB 限制）
+creditcard.csv
+
+# Python 快取與暫存檔
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虛擬環境與環境變數
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# 編輯器與作業系統暫存檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office 暫存鎖定檔
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# 日誌
+*.log
